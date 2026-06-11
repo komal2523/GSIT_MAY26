@@ -1,6 +1,5 @@
 I am master
-<<<<<<< HEAD
 login
-=======
 Payment
->>>>>>> payment
+google pay
+
